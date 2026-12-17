@@ -1,0 +1,10 @@
+Package: nmon-n950
+Version: @VERSION@
+Architecture: armel
+Maintainer: Sebastian Matkovich <smatkovi@users.noreply.github.com>
+Section: user/utilities
+Priority: optional
+Description: nmon 16q performance monitor for the N9/N950
+ Nigel's performance monitor (CPU, memory, network, disks, processes) in
+ the terminal, static with its own ncurses. Keys: n network, d disks,
+ c CPU, m memory, t top processes, q quit.
